@@ -4,11 +4,11 @@
   "avatar": "https://avatars.githubusercontent.com/u/165481574?v=4",
   "htmlUrl": "https://github.com/aya526dev",
   "metrics": {
-    "commits": 71,
-    "prs": 1,
+    "commits": 68,
+    "prs": 0,
     "issues": 1,
     "reviews": 0,
-    "involved": 5,
+    "involved": 4,
     "repos": 8
   },
   "langs": [
@@ -63,41 +63,6 @@
   ],
   "contrib": {
     "days": [
-      {
-        "date": "2025-11-30",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-01",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-02",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-03",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-04",
-        "count": 1,
-        "level": 1
-      },
-      {
-        "date": "2025-12-05",
-        "count": 9,
-        "level": 4
-      },
-      {
-        "date": "2025-12-06",
-        "count": 2,
-        "level": 1
-      },
       {
         "date": "2025-12-07",
         "count": 0,
@@ -1917,11 +1882,16 @@
         "date": "2026-12-05",
         "count": 0,
         "level": 0
+      },
+      {
+        "date": "2026-12-06",
+        "count": 0,
+        "level": 0
       }
     ],
     "total": 159
   },
   "season": "winter",
   "weather": "clear",
-  "generatedAt": "2026-12-05T19:45:55.285Z"
+  "generatedAt": "2026-12-06T05:22:22.046Z"
 }
